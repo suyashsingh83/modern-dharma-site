@@ -90,10 +90,6 @@ h1 {
   opacity: 1;
   color: var(--gold-bright, #e0bd61);
 }
-/* Book section: the second buying link (Pothi) sits close under the first, as one pair.
-   Kept up here because rules after line ~2400 are not read by browsers (see the
-   [data-fillout-id\] typo further down). */
-.hero-notebook-link.book-pothi-link { margin-top: .55rem; }
 .buttons { margin-top: 2.3rem; display: flex; gap: .8rem; flex-wrap: wrap; }
 .button {
   display: inline-flex;
@@ -2400,7 +2396,7 @@ h1 {
     transition: box-shadow 0.3s ease;
 }
 
-[data-fillout-id\]:hover {
+[data-fillout-id]:hover {
     box-shadow:
         0 0 0 1px rgba(200,154,75,0.10),
         0 0 12px rgba(200,154,75,0.05);
@@ -2474,6 +2470,10 @@ h1 {
    ========================================================= */
 .book-intro-copy .book-kindle-link {
   margin: 1.35rem 0 0 !important;
+}
+/* The second buying link (Pothi) sits close under the first, as one pair. */
+.book-intro-copy .book-kindle-link.book-pothi-link {
+  margin-top: .55rem !important;
 }
 
 .book-intro-copy .book-kindle-link a,
