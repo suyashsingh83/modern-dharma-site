@@ -90,6 +90,10 @@ h1 {
   opacity: 1;
   color: var(--gold-bright, #e0bd61);
 }
+/* Book section: the second buying link (Pothi) sits close under the first, as one pair.
+   Kept up here because rules after line ~2400 are not read by browsers (see the
+   [data-fillout-id\] typo further down). */
+.hero-notebook-link.book-pothi-link { margin-top: .55rem; }
 .buttons { margin-top: 2.3rem; display: flex; gap: .8rem; flex-wrap: wrap; }
 .button {
   display: inline-flex;
