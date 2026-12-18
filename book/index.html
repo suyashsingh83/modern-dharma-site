@@ -227,6 +227,16 @@ Together they continue the investigation.
 </p>
 {% endif %}
 
+{% if site.data.book.pothi_url and site.data.book.pothi_url != "" %}
+<p class="hero-notebook-link book-kindle-link book-pothi-link">
+  <a href="{{ site.data.book.pothi_url }}" target="_blank" rel="noopener noreferrer">
+    <span aria-hidden="true">△</span>
+    <span>{{ site.data.book.pothi_cta_label | default: "PAPERBACK IN INDIA" }}</span>
+    <span aria-hidden="true">→</span>
+  </a>
+</p>
+{% endif %}
+
         </div>
         <figure class="book-cover-panel">
           <picture>
